@@ -1,0 +1,2 @@
+q
+>>> Schema::getColumnListing('reviews');
